@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
+<meta name="color-scheme" content="dark">
 
 <title>Venkata Hanumanth Vendra | Principal DevOps &amp; Cloud Solutions Architect</title>
 <meta name="description" content="Venkata Hanumanth Vendra — Principal DevOps &amp; Cloud Solutions Architect. AWS Certified Solutions Architect – Professional with ~10 years designing secure, scalable, multi-cloud platforms: Kubernetes, Terraform, DevSecOps, FinOps and AI-assisted operations.">
@@ -27,14 +27,11 @@
 <meta name="twitter:description" content="~10 years designing secure, scalable, resilient multi-cloud platforms. AWS SA – Professional.">
 <meta name="twitter:image" content="https://hanumanthvendra.github.io/assets/images/og-image.png">
 
-<meta name="theme-color" content="#0a0f1a">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-<!-- Set theme before paint to avoid a flash of the wrong theme -->
-<script>
-(function(){try{var t=localStorage.getItem('theme');
-if(t!=='light'&&t!=='dark')t='dark';
-document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
-</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 
 <!-- JSON-LD: Person / ProfilePage -->
@@ -82,26 +79,21 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 <header class="nav" id="top">
   <div class="wrap nav__inner">
     <a class="brand" href="#top" aria-label="Venkata Hanumanth Vendra — home">
-      <span class="brand__mark" aria-hidden="true">VV</span>
-      <span class="brand__name">Venkata&nbsp;Vendra</span>
+      <span class="brand__name">Venkata<span class="brand__dot">.</span></span>
+      <span class="brand__role">Principal DevOps</span>
     </a>
 
     <nav class="nav__links" id="menu" aria-label="Primary">
-      <a href="#top" class="is-active">Home</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#resume">Resume</a>
+      <a href="#projects">Work</a>
+      <a href="#skills">Expertise</a>
       <a href="#contact">Contact</a>
     </nav>
 
     <div class="nav__actions">
-      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark and light theme" aria-pressed="false">
-        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g stroke-linecap="round"><path d="M12 2.5v2.6M12 18.9v2.6M4.2 4.2l1.9 1.9M17.9 17.9l1.9 1.9M2.5 12h2.6M18.9 12h2.6M4.2 19.8l1.9-1.9M17.9 6.1l1.9-1.9"/></g></svg>
-        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.4 6.4 0 0 0 10.5 10.5z"/></svg>
-      </button>
-      <button class="icon-btn nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+      <a class="btn btn--primary nav__resume" href="assets/Venkata_Hanumanth_Vendra_Resume.pdf" download>Resume</a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -112,37 +104,47 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 
 <!-- ============ HERO ============ -->
 <section class="hero" aria-labelledby="hero-name">
+  <div class="hero__media">
+    <img src="assets/images/venkata.jpg" alt="Portrait of Venkata Hanumanth Vendra"
+         width="1024" height="1536" decoding="async">
+  </div>
   <div class="wrap hero__inner">
-    <div class="hero__text">
-    <p class="hero__status"><span class="dot" aria-hidden="true"></span> India · Open to Remote Global &amp; GCC Opportunities</p>
-    <h1 class="hero__name" id="hero-name">Venkata Hanumanth Vendra</h1>
+    <ul class="hero__status">
+      <li>&gt; India · Open to remote</li>
+      <li>&gt; ~10 years · AWS SA — Professional</li>
+      <li>&gt; Global &amp; GCC</li>
+    </ul>
+    <h1 class="hero__name" id="hero-name">
+      <span>Venkata</span>
+      <span>Hanumanth</span>
+      <span>Vendra</span>
+    </h1>
     <p class="hero__title">Principal DevOps &amp; Cloud Solutions Architect</p>
     <p class="hero__tagline">Designing secure, scalable and resilient cloud platforms.</p>
-    <p class="hero__desc">
-      ~10 years driving cloud architecture and platform engineering. <strong>AWS Certified Solutions
-      Architect – Professional</strong> — building multi-cloud Kubernetes platforms, infrastructure
-      automation, DevSecOps, FinOps, cloud modernization and AI-assisted operations for fintech,
-      logistics and enterprise-scale products.
-    </p>
     <div class="hero__cta">
       <a class="btn btn--primary" href="#experience">View Experience</a>
-      <a class="btn" href="#projects">View Projects</a>
-      <a class="btn" href="assets/Venkata_Hanumanth_Vendra_Resume.pdf" download>Download Resume</a>
-      <a class="btn btn--ghost" href="https://www.linkedin.com/in/venkat93v" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a class="btn btn--ghost" href="https://github.com/hanumanthvendra" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn" href="#projects">Explore Work</a>
     </div>
     <ul class="hero__chips" aria-label="Focus areas">
       <li>Multi-Cloud</li><li>Kubernetes</li><li>Terraform</li><li>DevSecOps</li>
       <li>FinOps</li><li>Zero Trust</li><li>Agentic AI</li>
     </ul>
-    </div><!-- /.hero__text -->
-
-    <figure class="hero__figure">
-      <img src="assets/images/venkata.jpg" alt="Portrait of Venkata Hanumanth Vendra"
-           width="440" height="440" decoding="async"
-           onerror="this.closest('.hero__figure').remove()">
-    </figure>
   </div>
+  <ul class="hero__social" aria-label="Profiles">
+    <li><a href="https://www.linkedin.com/in/venkat93v" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.7 3.3a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM3.2 8.7h3v12.1h-3zM10 8.7h2.9v1.7h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7v7.3h-3v-6.5c0-1.5 0-3.5-2.1-3.5s-2.5 1.7-2.5 3.4v6.6H10z"/></svg>
+    </a></li>
+    <li><a href="https://github.com/hanumanthvendra" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.2-3.4-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.7.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+    </a></li>
+    <li><a href="mailto:venkat93v@gmail.com" aria-label="Email">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1v-11a1 1 0 0 1 1-1zm9 7.2 8.2-5.7H3.8L12 12.7zM4 16.2l4.6-3.2-1.2-1.6L4 13.6v2.6zm16 0v-2.6l-3.4-2.2-1.2 1.6L20 16.2z"/></svg>
+    </a></li>
+    <li><a href="https://wa.me/916361574583" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.1 3.2A8.7 8.7 0 0 0 4.6 16.3L3.4 20.6l4.4-1.2A8.7 8.7 0 1 0 12.1 3.2zm4.8 12.3c-.2.6-1.2 1.1-1.6 1.1-.4.1-.9.2-2.9-.6-2.4-1-4-3.5-4.1-3.6-.2-.2-1.3-1.7-1.3-3.2s.8-2.3 1.1-2.6c.3-.3.6-.4.9-.4h.6c.2 0 .4 0 .6.5.2.6.8 2 .8 2.1.1.2.1.3 0 .5-.1.2-.2.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.3.1 1.6.8 1.9.9.3.2.5.2.5.4.1.2.1.9-.1 1.5z"/></svg>
+    </a></li>
+  </ul>
+  <a class="hero__scroll" href="#about">Scroll</a>
 </section>
 
 <!-- ============ ABOUT ============ -->
@@ -167,6 +169,12 @@ document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
         platforms teams actually enjoy building on.
       </p>
     </div>
+    <ul class="about__stats reveal" aria-label="Headline outcomes">
+      <li><span>~10</span><small>Years experience</small></li>
+      <li><span>60%+</span><small>Cloud / CI cost cut</small></li>
+      <li><span>99.99%</span><small>Platform availability</small></li>
+      <li><span>AWS</span><small>Solutions Architect – Professional</small></li>
+    </ul>
   </div>
 </section>
 

@@ -8,25 +8,19 @@
   var yr = document.getElementById("year");
   if (yr) yr.textContent = new Date().getFullYear();
 
-  /* ---------- Theme (persisted; honours OS default first load) ---------- */
-  var toggle = document.getElementById("theme-toggle");
-  function applyTheme(t) {
-    root.setAttribute("data-theme", t);
-    if (toggle) toggle.setAttribute("aria-pressed", t === "light" ? "true" : "false");
-    var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", t === "light" ? "#ffffff" : "#0a0f1a");
+  /* Homepage stays cinematic black. Diagram pages keep their own theme. */
+  root.setAttribute("data-theme", "dark");
+  var meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", "#000000");
+
+  /* ---------- Nav background once the hero is left behind ---------- */
+  var nav = document.querySelector(".nav");
+  function paintNav() {
+    if (!nav) return;
+    nav.classList.toggle("is-scrolled", window.scrollY > 20);
   }
-  var saved = null;
-  try { saved = localStorage.getItem("theme"); } catch (e) {}
-  // Default to dark when the visitor has no saved preference; their toggle choice persists.
-  applyTheme(saved === "light" || saved === "dark" ? saved : "dark");
-  if (toggle) {
-    toggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
-      applyTheme(next);
-      try { localStorage.setItem("theme", next); } catch (e) {}
-    });
-  }
+  window.addEventListener("scroll", paintNav, { passive: true });
+  paintNav();
 
   /* ---------- Mobile menu ---------- */
   var burger = document.getElementById("burger");
@@ -34,11 +28,13 @@
   function closeMenu() {
     if (!menu) return;
     menu.classList.remove("open");
+    document.body.classList.remove("nav-open");
     if (burger) { burger.setAttribute("aria-expanded", "false"); burger.setAttribute("aria-label", "Open menu"); }
   }
   if (burger && menu) {
     burger.addEventListener("click", function () {
       var open = menu.classList.toggle("open");
+      document.body.classList.toggle("nav-open", open);
       burger.setAttribute("aria-expanded", open ? "true" : "false");
       burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
     });
@@ -65,12 +61,10 @@
   links.forEach(function (a) { byId[a.getAttribute("href").slice(1)] = a; });
   function setActive(id) {
     links.forEach(function (a) { a.classList.remove("is-active"); a.removeAttribute("aria-current"); });
-    if (byId[id]) { byId[id].classList.add("is-active"); byId[id].setAttribute("aria-current", "true"); }
+    if (id && byId[id]) { byId[id].classList.add("is-active"); byId[id].setAttribute("aria-current", "true"); }
   }
-  // observe real content sections (not the header target #top)
   var sections = links
     .map(function (a) { return a.getAttribute("href").slice(1); })
-    .filter(function (id) { return id !== "top"; })
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
   if ("IntersectionObserver" in window && sections.length) {
@@ -79,8 +73,7 @@
     }, { rootMargin: "-45% 0px -50% 0px", threshold: 0 });
     sections.forEach(function (s) { spy.observe(s); });
   }
-  // Near the top, "Home" is active
-  function topGuard() { if (window.scrollY < 240) setActive("top"); }
+  function topGuard() { if (window.scrollY < 280) setActive(null); }
   window.addEventListener("scroll", topGuard, { passive: true });
   topGuard();
 
